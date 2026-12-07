@@ -1,0 +1,14 @@
+{
+    "model": "TF-IDF + Logistic Regression",
+    "training_examples": 80,
+    "testing_examples": 20,
+    "test_accuracy": 0.95,
+    "intents": [
+        "deadline",
+        "eligibility",
+        "fees",
+        "required_documents"
+    ],
+    "passages": 50,
+    "notices": 8
+}
